@@ -1,0 +1,14 @@
+[project]
+name = "bjursas-tracker"
+version = "0.1.0"
+description = "Scraper for Björsäs booking site to notify about non-camping availability"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "selenium>=4.0",
+    "beautifulsoup4>=4.0",
+    "requests>=2.0",
+    "apscheduler>=3.0",
+    "python-dotenv>=1.0",
+    "webdriver-manager>=4.0",
+]
